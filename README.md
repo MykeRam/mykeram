@@ -27,7 +27,7 @@
 ###
 
 <p align="left">
-  I'm a flight attendant transitioning into software engineering through TripleTen's Software Engineering program. I specialize in building responsive web experiences and full-stack JavaScript applications, with hands-on experience developing interactive front ends, RESTful APIs, and database-backed projects. My aviation background has strengthened my communication, adaptability, attention to detail, and ability to solve problems calmly under pressure. Outside of coding, I enjoy film and digital photography, especially capturing moments while traveling.
+  I completed TripleTen's Software Engineering coursework and am pursuing software engineering roles. I build responsive web apps with React, JavaScript, and TypeScript, and work with Node.js, Express, MongoDB, PostgreSQL, and Supabase to build REST APIs and authenticated workflows. My final project, News Explorer, connects a React frontend to an Express API with JWT authentication and a personal saved-articles library. My background as a flight attendant shaped how I communicate, adapt, and solve problems under pressure. Outside of coding, I enjoy film and digital photography.
 </p>
 
 ---
@@ -46,9 +46,13 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" height="28" alt="node.js badge" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" height="28" alt="express.js badge" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" height="28" alt="mongodb badge" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="28" alt="PostgreSQL badge" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=000000" height="28" alt="Supabase badge" />
   <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge" height="28" alt="rest api badge" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="28" alt="git badge" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="28" alt="github badge" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" height="28" alt="GitHub Actions badge" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" height="28" alt="Google Cloud badge" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" height="28" alt="bash badge" />
   <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=000000" height="28" alt="webpack badge" />
   <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" height="28" alt="jest badge" />
